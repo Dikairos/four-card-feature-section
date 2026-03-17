@@ -1,0 +1,42 @@
+@media screen and (min-width: 750px){
+   
+
+.desc{
+    width: 500px;
+    margin: auto;
+    text-align: center;
+}
+
+
+   .main-cont{
+width:300px;
+display: flex;
+flex-direction: column;
+gap: 30px;
+font-size: 15px;
+margin: auto;
+
+}
+   
+    .blue-cont{
+position: relative;
+left: -330px;
+top: 200px;
+   } 
+
+.red-cont{
+    position: relative;
+    top: -200px
+}
+.orange-cont{
+    position: relative;
+    top: -200px;
+}
+    
+
+   .purple-cont{
+    position: relative;
+    left: 330px;
+    top: -530px;
+   }
+}

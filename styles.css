@@ -1,0 +1,129 @@
+
+@import url(https://fonts.google.com/specimen/Poppins);
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+body{
+    font-family: Poppins;
+}
+
+#title{
+    text-align: center;
+width: 300px;
+margin: 50px auto 0px auto;
+
+padding: 15px;
+font-size: 1.5em;
+}
+
+
+.desc{
+    margin-right: 30px;
+   font-size: 16px;
+   text-align: center;
+   padding: 10px 40px 10px 50px;
+   margin-bottom: 30px;
+}
+
+
+.main-cont{
+width: 80%;
+display: flex;
+flex-direction: column;
+gap: 30px;
+font-size: 15px;
+margin: auto;
+
+}
+
+.blue-cont{
+    gap: 10px;
+    justify-content: flex-end;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 5px;
+    border: none;
+    border-top: 6px solid hsl(180, 62%, 55%);
+    box-shadow: 0px 3px 6px 0px;
+}
+.blue-cont p{
+    line-height: 1.3;
+      
+}
+
+.red-cont{
+    gap: 10px;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 5px;
+    border-top: 6px solid hsl(0, 78%, 62%);
+    box-shadow: 0px 3px 10px 0px;
+}
+
+.red-cont p{
+    padding-right: 50px;
+    line-height: 1.3;
+}
+
+.orange-cont{
+    gap: 10px;
+    display: flex;
+    padding: 20px;
+    justify-content: flex-end;
+    flex-direction: column;
+    border-radius: 5px;
+    border-top: 6px solid hsl(34, 97%, 64%);
+    box-shadow: 0px 3px 10px 0px;
+}
+
+.orange-cont p{
+    padding-right: 50px;
+    line-height: 1.3;
+}
+
+
+
+.purple-cont{
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    justify-content: flex-end;
+    flex-direction: column;
+    border-radius: 5px;
+    border-top: 6px solid hsl(212, 86%, 64%);
+    box-shadow: 0px 3px 10px 0px;
+margin-bottom: 30px;
+}
+
+.purple-cont p{
+    padding-right: 50px;
+    line-height: 1.3;
+}
+
+h2{
+width: 200px;
+font-size: 1.5rem;
+font-family:Poppins;
+}
+
+.icon{
+    width: 30%;
+    height: 30%;
+    align-self: flex-end;
+    padding: 10px;
+}
+
+
+
+
